@@ -1,0 +1,485 @@
+site_name: Serverless Framework Documentation
+site_description: Deliver software with radically less overhead.
+site_author: Serverless Framework
+site_url: https://www.serverless.com/framework/docs/
+
+# Repository
+repo_name: serverless/docs
+repo_url: https://github.com/serverless/docs
+edit_uri: edit/main/docs/
+
+# Copyright
+copyright: Copyright &copy; Serverless Framework
+
+# Theme
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.annotate
+  icon:
+    repo: fontawesome/brands/github
+
+# Extensions
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+# Plugins
+plugins:
+  - search
+  - minify:
+      minify_html: true
+
+# Navigation
+nav:
+  - Home: README.md
+  - Get Started:
+    - Setup: getting-started.md
+    - Tutorial: tutorial.md
+    - Concepts: providers/aws/guide/intro.md
+    - AWS Credentials: providers/aws/guide/credentials.md
+  - Usage:
+    - Deploying: providers/aws/guide/deploying.md
+    - Packaging: providers/aws/guide/packaging.md
+    - Testing: providers/aws/guide/testing.md
+    - Services: providers/aws/guide/services.md
+    - Functions: providers/aws/guide/functions.md
+    - Events:
+      - Overview: providers/aws/guide/events.md
+      - HTTP (API Gateway v2): providers/aws/events/http-api.md
+      - REST (API Gateway v1): providers/aws/events/apigateway.md
+      - ActiveMQ: providers/aws/events/activemq.md
+      - Application Load Balancer: providers/aws/events/alb.md
+      - Alexa Skill: providers/aws/events/alexa-skill.md
+      - Alexa Smart Home: providers/aws/events/alexa-smart-home.md
+      - CloudWatch Event: providers/aws/events/cloudwatch-event.md
+      - CloudWatch Log: providers/aws/events/cloudwatch-log.md
+      - CloudFront: providers/aws/events/cloudfront.md
+      - Cognito User Pool: providers/aws/events/cognito-user-pool.md
+      - EventBridge Event: providers/aws/events/event-bridge.md
+      - IoT: providers/aws/events/iot.md
+      - IoT Fleet Provisioning: providers/aws/events/iot-fleet-provisioning.md
+      - Kafka: providers/aws/events/kafka.md
+      - Kinesis & DynamoDB: providers/aws/events/streams.md
+      - MSK: providers/aws/events/msk.md
+      - RabbitMQ: providers/aws/events/rabbitmq.md
+      - S3: providers/aws/events/s3.md
+      - Schedule: providers/aws/events/schedule.md
+      - SNS: providers/aws/events/sns.md
+      - SQS: providers/aws/events/sqs.md
+      - Websocket: providers/aws/events/websocket.md
+    - Layers: providers/aws/guide/layers.md
+    - IAM Function Permissions: providers/aws/guide/iam.md
+    - Parameters: guides/parameters.md
+    - Variables: providers/aws/guide/variables.md
+    - Resources: providers/aws/guide/resources.md
+    - Composing services: guides/compose.md
+    - Workflow Tips: providers/aws/guide/workflow.md
+    - Plugins:
+      - Overview: guides/plugins/README.md
+      - Creating Plugins: guides/plugins/creating-plugins.md
+      - CLI Output: guides/plugins/cli-output.md
+      - Custom Commands: guides/plugins/custom-commands.md
+      - Custom Variables: guides/plugins/custom-variables.md
+      - Extending the Configuration schema: guides/plugins/custom-configuration.md
+      - Extending and overriding configuration: guides/plugins/extending-configuration.md
+  - Examples and Tutorials: examples-and-tutorials.md
+  - Cloud Providers:
+    - Overview: providers/README.md
+    - AWS: providers/aws/README.md
+    - Azure:
+      - Overview: providers/azure/README.md
+      - CLI Reference:
+        - Overview: providers/azure/cli-reference/README.md
+        - create: providers/azure/cli-reference/create.md
+        - deploy: providers/azure/cli-reference/deploy.md
+        - deploy list: providers/azure/cli-reference/deploy-list.md
+        - invoke: providers/azure/cli-reference/invoke.md
+        - deploy function: providers/azure/cli-reference/deploy-function.md
+        - remove: providers/azure/cli-reference/remove.md
+        - install: providers/azure/cli-reference/install.md
+        - logs: providers/azure/cli-reference/logs.md
+        - Plugin List: providers/azure/cli-reference/plugin-list.md
+        - Plugin Search: providers/azure/cli-reference/plugin-search.md
+        - Plugin Install: providers/azure/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/azure/cli-reference/plugin-uninstall.md
+        - Print: providers/azure/cli-reference/print.md
+      - Events:
+        - Overview: providers/azure/events/README.md
+        - HTTP: providers/azure/events/http.md
+        - Timer: providers/azure/events/timer.md
+        - Queue Storage: providers/azure/events/queuestorage.md
+        - Service Bus: providers/azure/events/servicebus.md
+        - Event Hubs: providers/azure/events/eventhubs.md
+        - Blob Storage: providers/azure/events/blobstorage.md
+        - Cosmos DB: providers/azure/events/cosmosdb.md
+        - Other Bindings: providers/azure/events/other.md
+      - Examples: providers/azure/examples/README.md
+      - Guide:
+        - Overview: providers/azure/guide/README.md
+        - Intro: providers/azure/guide/intro.md
+        - Quick Start: providers/azure/guide/quick-start.md
+        - Installation: providers/azure/guide/installation.md
+        - Credentials: providers/azure/guide/credentials.md
+        - Function Apps: providers/azure/guide/function-apps.md
+        - Functions: providers/azure/guide/functions.md
+        - Events: providers/azure/guide/events.md
+        - Deploying: providers/azure/guide/deploying.md
+        - Testing: providers/azure/guide/testing.md
+        - Packaging: providers/azure/guide/packaging.md
+        - Workflow: providers/azure/guide/workflow.md
+        - Serverless.yml: providers/azure/guide/serverless.yml.md
+    - Tencent:
+      - Overview: providers/tencent/README.md
+      - CLI Reference:
+        - Overview: providers/tencent/cli-reference/README.md
+        - create: providers/tencent/cli-reference/create.md
+        - install: providers/tencent/cli-reference/install.md
+        - deploy function: providers/tencent/cli-reference/deploy-function.md
+        - deploy: providers/tencent/cli-reference/deploy.md
+        - invoke: providers/tencent/cli-reference/invoke.md
+        - deploy list: providers/tencent/cli-reference/deploy-list.md
+        - logs: providers/tencent/cli-reference/logs.md
+        - metrics: providers/tencent/cli-reference/metrics.md
+        - info: providers/tencent/cli-reference/info.md
+        - remove: providers/tencent/cli-reference/remove.md
+      - Events:
+        - Overview: providers/tencent/events/README.md
+        - API Gateway: providers/tencent/events/apigateway.md
+        - Cloud Kafka: providers/tencent/events/cloud-kafka.md
+        - CMQ: providers/tencent/events/cmq.md
+        - cos: providers/tencent/events/cos.md
+        - Timer: providers/tencent/events/timer.md
+      - Guide:
+        - Overview: providers/tencent/guide/README.md
+        - Intro: providers/tencent/guide/intro.md
+        - Installation: providers/tencent/guide/installation.md
+        - Quick Start: providers/tencent/guide/quick-start.md
+        - Credentials: providers/tencent/guide/credentials.md
+        - Services: providers/tencent/guide/services.md
+        - Functions: providers/tencent/guide/functions.md
+        - Events: providers/tencent/guide/events.md
+        - Deploying: providers/tencent/guide/deploying.md
+        - Packaging: providers/tencent/guide/packaging.md
+        - Variables: providers/tencent/guide/variables.md
+        - Workflow: providers/tencent/guide/workflow.md
+    - Google:
+      - Overview: providers/google/README.md
+      - CLI Reference:
+        - Overview: providers/google/cli-reference/README.md
+        - create: providers/google/cli-reference/create.md
+        - install: providers/google/cli-reference/install.md
+        - package: providers/google/cli-reference/package.md
+        - deploy: providers/google/cli-reference/deploy.md
+        - info: providers/google/cli-reference/info.md
+        - invoke: providers/google/cli-reference/invoke.md
+        - invoke local: providers/google/cli-reference/invoke-local.md
+        - logs: providers/google/cli-reference/logs.md
+        - remove: providers/google/cli-reference/remove.md
+        - Plugin List: providers/google/cli-reference/plugin-list.md
+        - Plugin Search: providers/google/cli-reference/plugin-search.md
+        - Plugin Install: providers/google/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/google/cli-reference/plugin-uninstall.md
+        - Print: providers/google/cli-reference/print.md
+      - Events:
+        - Overview: providers/google/events/README.md
+        - HTTP: providers/google/events/http.md
+        - Event: providers/google/events/event.md
+      - Examples: providers/google/examples/README.md
+      - Guide:
+        - Overview: providers/google/guide/README.md
+        - Intro: providers/google/guide/intro.md
+        - Installation: providers/google/guide/installation.md
+        - Quick Start: providers/google/guide/quick-start.md
+        - Credentials: providers/google/guide/credentials.md
+        - Services: providers/google/guide/services.md
+        - Functions: providers/google/guide/functions.md
+        - Events: providers/google/guide/events.md
+        - Deploying: providers/google/guide/deploying.md
+        - Packaging: providers/google/guide/packaging.md
+        - Workflow: providers/google/guide/workflow.md
+    - Knative:
+      - Overview: providers/knative/README.md
+      - CLI Reference:
+        - Overview: providers/knative/cli-reference/README.md
+        - create: providers/knative/cli-reference/create.md
+        - install: providers/knative/cli-reference/install.md
+        - deploy: providers/knative/cli-reference/deploy.md
+        - invoke: providers/knative/cli-reference/invoke.md
+        - info: providers/knative/cli-reference/info.md
+        - remove: providers/knative/cli-reference/remove.md
+      - Events:
+        - Overview: providers/knative/events/README.md
+        - Custom: providers/knative/events/custom.md
+        - Kafka: providers/knative/events/kafka.md
+        - Google Cloud PubSub: providers/knative/events/gcp-pub-sub.md
+        - AWS SQS: providers/knative/events/aws-sqs.md
+        - CronJob: providers/knative/events/cron.md
+      - Guide:
+        - Overview: providers/knative/guide/README.md
+        - Intro: providers/knative/guide/intro.md
+        - Installation: providers/knative/guide/installation.md
+        - Quick Start: providers/knative/guide/quick-start.md
+        - Credentials: providers/knative/guide/credentials.md
+        - Services: providers/knative/guide/services.md
+        - Functions: providers/knative/guide/functions.md
+        - Events: providers/knative/guide/events.md
+        - Deploying: providers/knative/guide/deploying.md
+        - Variables: providers/knative/guide/variables.md
+        - Packaging: providers/knative/guide/packaging.md
+        - Workflow: providers/knative/guide/workflow.md
+    - Alibaba Cloud:
+      - Overview: providers/aliyun/README.md
+      - CLI Reference:
+        - Overview: providers/aliyun/cli-reference/README.md
+        - create: providers/aliyun/cli-reference/create.md
+        - install: providers/aliyun/cli-reference/install.md
+        - package: providers/aliyun/cli-reference/package.md
+        - deploy: providers/aliyun/cli-reference/deploy.md
+        - info: providers/aliyun/cli-reference/info.md
+        - invoke: providers/aliyun/cli-reference/invoke.md
+        - login: providers/aliyun/cli-reference/login.md
+        - logs: providers/aliyun/cli-reference/logs.md
+        - remove: providers/aliyun/cli-reference/remove.md
+      - Events:
+        - Overview: providers/aliyun/events/README.md
+        - HTTP: providers/aliyun/events/http.md
+        - OSS: providers/aliyun/events/oss.md
+      - Guide:
+        - Overview: providers/aliyun/guide/README.md
+        - Intro: providers/aliyun/guide/intro.md
+        - Installation: providers/aliyun/guide/installation.md
+        - Quick Start: providers/aliyun/guide/quick-start.md
+        - Credentials: providers/aliyun/guide/credentials.md
+        - Services: providers/aliyun/guide/services.md
+        - Functions: providers/aliyun/guide/functions.md
+        - Events: providers/aliyun/guide/events.md
+        - Deploying: providers/aliyun/guide/deploying.md
+        - Packaging: providers/aliyun/guide/packaging.md
+        - Variables: providers/aliyun/guide/variables.md
+        - Workflow: providers/aliyun/guide/workflow.md
+    - Cloudflare Workers:
+      - Overview: providers/cloudflare/README.md
+      - CLI Reference:
+        - Overview: providers/cloudflare/cli-reference/README.md
+        - create: providers/cloudflare/cli-reference/create.md
+        - deploy: providers/cloudflare/cli-reference/deploy.md
+        - invoke: providers/cloudflare/cli-reference/invoke.md
+        - remove: providers/cloudflare/cli-reference/remove.md
+        - Plugin List: providers/cloudflare/cli-reference/plugin-list.md
+        - Plugin Search: providers/cloudflare/cli-reference/plugin-search.md
+        - Plugin Install: providers/cloudflare/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/cloudflare/cli-reference/plugin-uninstall.md
+      - Events:
+        - Overview: providers/cloudflare/events/README.md
+        - HTTP Events: providers/cloudflare/events/http.md
+      - Guide:
+        - Overview: providers/cloudflare/guide/README.md
+        - Intro: providers/cloudflare/guide/intro.md
+        - Quick Start: providers/cloudflare/guide/quick-start.md
+        - Installation: providers/cloudflare/guide/installation.md
+        - Services: providers/cloudflare/guide/services.md
+        - Functions: providers/cloudflare/guide/functions.md
+        - Events: providers/cloudflare/guide/events.md
+        - Deploying: providers/cloudflare/guide/deploying.md
+        - Debugging: providers/cloudflare/guide/debugging.md
+        - Workflow: providers/cloudflare/guide/workflow.md
+    - Fn:
+      - Overview: providers/fn/README.md
+      - CLI Reference:
+        - Overview: providers/fn/cli-reference/README.md
+        - create: providers/fn/cli-reference/create.md
+        - deploy: providers/fn/cli-reference/deploy.md
+        - invoke: providers/fn/cli-reference/invoke.md
+        - logs: providers/fn/cli-reference/logs.md
+        - info: providers/fn/cli-reference/info.md
+        - remove: providers/fn/cli-reference/remove.md
+        - Plugin List: providers/fn/cli-reference/plugin-list.md
+        - Plugin Search: providers/fn/cli-reference/plugin-search.md
+        - Plugin Install: providers/fn/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/fn/cli-reference/plugin-uninstall.md
+      - Fn Events:
+        - Overview: providers/fn/events/README.md
+        - HTTP Events: providers/fn/events/http.md
+      - Guide:
+        - Overview: providers/fn/guide/README.md
+        - Intro: providers/fn/guide/intro.md
+        - Quick Start: providers/fn/guide/quick-start.md
+        - Installation: providers/fn/guide/installation.md
+        - Events: providers/fn/guide/events.md
+        - Deploying: providers/fn/guide/deploying.md
+        - Debugging: providers/fn/guide/debugging.md
+        - Workflow: providers/fn/guide/workflow.md
+    - Kubeless:
+      - Overview: providers/kubeless/README.md
+      - CLI Reference:
+        - Overview: providers/kubeless/cli-reference/README.md
+        - create: providers/kubeless/cli-reference/create.md
+        - deploy: providers/kubeless/cli-reference/deploy.md
+        - invoke: providers/kubeless/cli-reference/invoke.md
+        - logs: providers/kubeless/cli-reference/logs.md
+        - info: providers/kubeless/cli-reference/info.md
+        - remove: providers/kubeless/cli-reference/remove.md
+        - Plugin List: providers/kubeless/cli-reference/plugin-list.md
+        - Plugin Search: providers/kubeless/cli-reference/plugin-search.md
+        - Plugin Install: providers/kubeless/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/kubeless/cli-reference/plugin-uninstall.md
+      - Kubeless Events:
+        - Overview: providers/kubeless/events/README.md
+        - HTTP Events: providers/kubeless/events/http.md
+        - PubSub: providers/kubeless/events/pubsub.md
+        - Schedule: providers/kubeless/events/scheduler.md
+      - Guide:
+        - Overview: providers/kubeless/guide/README.md
+        - Intro: providers/kubeless/guide/intro.md
+        - Quick Start: providers/kubeless/guide/quick-start.md
+        - Installation: providers/kubeless/guide/installation.md
+        - Services: providers/kubeless/guide/services.md
+        - Functions: providers/kubeless/guide/functions.md
+        - Events: providers/kubeless/guide/events.md
+        - Deploying: providers/kubeless/guide/deploying.md
+        - Debugging: providers/kubeless/guide/debugging.md
+        - Workflow: providers/kubeless/guide/workflow.md
+        - Packaging: providers/kubeless/guide/packaging.md
+    - OpenWhisk:
+      - Overview: providers/openwhisk/README.md
+      - CLI Reference:
+        - Overview: providers/openwhisk/cli-reference/README.md
+        - config credentials: providers/openwhisk/cli-reference/config-credentials.md
+        - create: providers/openwhisk/cli-reference/create.md
+        - install: providers/openwhisk/cli-reference/install.md
+        - deploy: providers/openwhisk/cli-reference/deploy.md
+        - deploy function: providers/openwhisk/cli-reference/deploy-function.md
+        - invoke: providers/openwhisk/cli-reference/invoke.md
+        - invoke local: providers/openwhisk/cli-reference/invoke-local.md
+        - logs: providers/openwhisk/cli-reference/logs.md
+        - info: providers/openwhisk/cli-reference/info.md
+        - remove: providers/openwhisk/cli-reference/remove.md
+        - Plugin List: providers/openwhisk/cli-reference/plugin-list.md
+        - Plugin Search: providers/openwhisk/cli-reference/plugin-search.md
+        - Plugin Install: providers/openwhisk/cli-reference/plugin-install.md
+        - Plugin Uninstall: providers/openwhisk/cli-reference/plugin-uninstall.md
+        - Print: providers/openwhisk/cli-reference/print.md
+        - serverless stats: providers/openwhisk/cli-reference/slstats.md
+      - OpenWhisk Events:
+        - Overview: providers/openwhisk/events/README.md
+        - API Gateway: providers/openwhisk/events/apigateway.md
+        - Triggers: providers/openwhisk/events/triggers.md
+        - Cloudant: providers/openwhisk/events/cloudant.md
+        - Message Hub: providers/openwhisk/events/messagehub.md
+        - Schedule: providers/openwhisk/events/schedule.md
+      - Examples:
+        - Overview: providers/openwhisk/examples/README.md
+        - Hello World Java Example:
+          - Overview: providers/openwhisk/examples/hello-world/java/README.md
+          - Hello World Java Example: providers/openwhisk/examples/hello-world/java/README.md
+          - Hello World PHP Example: providers/openwhisk/examples/hello-world/php/README.md
+          - Hello World Swift Example: providers/openwhisk/examples/hello-world/swift/README.md
+      - Guide:
+        - Overview: providers/openwhisk/guide/README.md
+        - Intro: providers/openwhisk/guide/intro.md
+        - Quick Start: providers/openwhisk/guide/quick-start.md
+        - Installation: providers/openwhisk/guide/installation.md
+        - Credentials: providers/openwhisk/guide/credentials.md
+        - Services: providers/openwhisk/guide/services.md
+        - Functions: providers/openwhisk/guide/functions.md
+        - Events: providers/openwhisk/guide/events.md
+        - Web Actions: providers/openwhisk/guide/web-actions.md
+        - Deploying: providers/openwhisk/guide/deploying.md
+        - Testing: providers/openwhisk/guide/testing.md
+        - Packaging: providers/openwhisk/guide/packaging.md
+        - Workflow: providers/openwhisk/guide/workflow.md
+        - Serverless.yml: providers/openwhisk/guide/serverless.yml.md
+  - Dashboard:
+    - Overview: guides/dashboard/README.md
+    - Monitoring & Observability:
+      - Overview: guides/dashboard/monitoring/README.md
+      - Metrics: guides/dashboard/monitoring/metrics.md
+      - Traces: guides/dashboard/monitoring/traces.md
+      - Troubleshoot: guides/dashboard/monitoring/troubleshoot.md
+      - SDK:
+        - Overview: guides/dashboard/monitoring/sdk/README.md
+        - Node.js: guides/dashboard/monitoring/sdk/nodejs.md
+        - Python: guides/dashboard/monitoring/sdk/python.md
+    - Parameters: guides/dashboard/parameters.md
+    - Outputs: guides/dashboard/output-variables.md
+    - Providers: guides/dashboard/providers.md
+    - CI/CD:
+      - Overview: guides/dashboard/cicd/README.md
+      - Branch Deployments: guides/dashboard/cicd/branch-deployments.md
+      - Preview Deployments: guides/dashboard/cicd/preview-deployments.md
+      - Custom Scripts: guides/dashboard/cicd/custom-scripts.md
+      - Testing: guides/dashboard/cicd/running-tests.md
+      - Private Packages: guides/dashboard/cicd/private-packages.md
+      - Notifications: guides/dashboard/cicd/notifications.md
+      - Mono Repos: guides/dashboard/cicd/mono-repo.md
+      - Deploy in your own CI/CD: guides/dashboard/cicd/running-in-your-own-cicd.md
+      - Best Practices: guides/dashboard/cicd/best-practices.md
+      - Troubleshooting: guides/dashboard/cicd/troubleshooting.md
+      - FAQ: guides/dashboard/cicd/faq.md
+    - Testing: guides/dashboard/testing.md
+    - Upgrading To V2: guides/dashboard/upgrade-to-v2.md
+  - Serverless.yml Reference: providers/aws/guide/serverless.yml.md
+  - CLI Reference:
+    - Overview: providers/aws/cli-reference/README.md
+    - config: providers/aws/cli-reference/config.md
+    - config credentials: providers/aws/cli-reference/config-credentials.md
+    - create: providers/aws/cli-reference/create.md
+    - install: providers/aws/cli-reference/install.md
+    - package: providers/aws/cli-reference/package.md
+    - deploy: providers/aws/cli-reference/deploy.md
+    - deploy function: providers/aws/cli-reference/deploy-function.md
+    - deploy list: providers/aws/cli-reference/deploy-list.md
+    - invoke: providers/aws/cli-reference/invoke.md
+    - invoke local: providers/aws/cli-reference/invoke-local.md
+    - logs: providers/aws/cli-reference/logs.md
+    - login: providers/aws/cli-reference/login.md
+    - metrics: providers/aws/cli-reference/metrics.md
+    - info: providers/aws/cli-reference/info.md
+    - rollback: providers/aws/cli-reference/rollback.md
+    - rollback function: providers/aws/cli-reference/rollback-function.md
+    - remove: providers/aws/cli-reference/remove.md
+    - plugin list: providers/aws/cli-reference/plugin-list.md
+    - plugin search: providers/aws/cli-reference/plugin-search.md
+    - plugin install: providers/aws/cli-reference/plugin-install.md
+    - plugin uninstall: providers/aws/cli-reference/plugin-uninstall.md
+    - generate event: providers/aws/cli-reference/generate-event.md
+    - print: providers/aws/cli-reference/print.md
+    - serverless stats: providers/aws/cli-reference/slstats.md
+  - Learn More:
+    - Upgrading to v3: guides/upgrading-v3.md
+    - Configuration Validation: configuration-validation.md
+    - Resolution of Environment Variables: environment-variables.md
+    - Deprecations: deprecations.md
+    - Telemetry and Notifications: telemetry.md
+
