@@ -90,8 +90,8 @@ In addition to the out-of-the-box instrumentation provided by Serverless Framewo
 
 See the SDK documentation for Node and Python for details:
 
-- [Full NodeJS Documentation](../sdk/nodejs.md)
-- [Full Python Documentation](../sdk/python.md)
+- [Full NodeJS Documentation](./sdk/nodejs.md)
+- [Full Python Documentation](./sdk/python.md)
 
 ## Supported AWS Lambda Runtimes
 

@@ -151,7 +151,7 @@ If you have your service running locally (in another terminal), you can run:
 $ sls invoke local -f hello -p data.json
 ```
 
-If you configured your function app to [run with APIM](./docs/examples/apim.md), you can run:
+If you configured your function app to run with APIM (see [Configuring API Management](https://github.com/serverless/serverless-azure-functions/blob/master/docs/examples/apim.md)), you can run:
 
 ```bash
 $ sls invoke apim -f hello -p data.json

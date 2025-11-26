@@ -44,7 +44,7 @@ disabledDeprecations:
 
 ### Parameters
 
-Learn more about stage parameters in the [Parameters documentation](../../../guides/parameters.md).
+Learn more about stage parameters in the [Parameters documentation](../../../guides/dashboard/parameters.md).
 
 ```yml
 # serverless.yml

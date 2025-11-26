@@ -118,7 +118,7 @@ Let's break down the example above into 3 steps:
 
 2. Because of the dependency introduced by the variable, `serverless deploy` will automatically **deploy `service-a` first, and then `service-b`.**
 
-3. The value will be passed to `service-b` [as a parameter](./parameters.md) named `queueUrl`. Parameters can be referenced in Serverless Framework configuration via the `${param:xxx}` syntax:
+3. The value will be passed to `service-b` [as a parameter](./dashboard/parameters.md) named `queueUrl`. Parameters can be referenced in Serverless Framework configuration via the `${param:xxx}` syntax:
 
    ```yaml
    # service-b/serverless.yml
