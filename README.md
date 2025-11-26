@@ -1,8 +1,69 @@
-# Serverless Framework Documentation
+# Serverless Framework v3 Documentation
 
 **Deliver software with radically less overhead.**
 
-This is the guiding principle behind the Serverless Framework, which was developed following the release of AWS Lambda in 2014. The Serverless Framework pioneered serverless architecture on AWS, a transformative approach to building applications on cloud infrastructure that auto-scales, incurs no charges when idle, and typically demands minimal maintenance. Today, it continues to be the leading developer tool for deploying serverless architectures.
+> 📚 **[View Live Documentation →](https://privatejava.github.io/serverless-v3-docs/)**
+
+> ⚡ **This repository contains the complete documentation for Serverless Framework v3** - the latest version of the Serverless Framework with improved performance, better developer experience, and enhanced features.
+
+## Quick Links
+
+**🚀 Getting Started**
+- [Setup & Installation](https://privatejava.github.io/serverless-v3-docs/getting-started/)
+- [Tutorial](https://privatejava.github.io/serverless-v3-docs/tutorial/)
+- [Core Concepts](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/intro/)
+- [AWS Credentials Setup](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/credentials/)
+
+**⚙️ Essential Guides**
+- [Deploying to AWS](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/deploying/)
+- [Serverless.yml Reference](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/serverless.yml/)
+- [Functions](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/functions/)
+- [Events Overview](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/events/)
+- [Variables](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/variables/)
+- [Resources](https://privatejava.github.io/serverless-v3-docs/providers/aws/guide/resources/)
+
+**🔌 Plugins & Extensions**
+- [Plugins Overview](https://privatejava.github.io/serverless-v3-docs/guides/plugins/)
+- [Creating Plugins](https://privatejava.github.io/serverless-v3-docs/guides/plugins/creating-plugins/)
+- [Custom Commands](https://privatejava.github.io/serverless-v3-docs/guides/plugins/custom-commands/)
+
+**📋 CLI Reference**
+- [CLI Overview](https://privatejava.github.io/serverless-v3-docs/providers/aws/cli-reference/)
+- [Deploy Command](https://privatejava.github.io/serverless-v3-docs/providers/aws/cli-reference/deploy/)
+- [Invoke Command](https://privatejava.github.io/serverless-v3-docs/providers/aws/cli-reference/invoke/)
+- [Logs Command](https://privatejava.github.io/serverless-v3-docs/providers/aws/cli-reference/logs/)
+
+**☁️ Cloud Providers**
+- [AWS](https://privatejava.github.io/serverless-v3-docs/providers/aws/)
+- [Azure](https://privatejava.github.io/serverless-v3-docs/providers/azure/)
+- [Google Cloud](https://privatejava.github.io/serverless-v3-docs/providers/google/)
+- [Cloudflare Workers](https://privatejava.github.io/serverless-v3-docs/providers/cloudflare/)
+
+**📊 Dashboard & Monitoring**
+- [Dashboard Overview](https://privatejava.github.io/serverless-v3-docs/guides/dashboard/)
+- [Monitoring & Observability](https://privatejava.github.io/serverless-v3-docs/guides/dashboard/monitoring/)
+- [CI/CD](https://privatejava.github.io/serverless-v3-docs/guides/dashboard/cicd/)
+
+**📖 Learn More**
+- [Upgrading to v3](https://privatejava.github.io/serverless-v3-docs/guides/upgrading-v3/) ⭐ **Start here if migrating from v2**
+- [Configuration Validation](https://privatejava.github.io/serverless-v3-docs/configuration-validation/)
+- [Environment Variables](https://privatejava.github.io/serverless-v3-docs/environment-variables/)
+- [Examples & Tutorials](https://privatejava.github.io/serverless-v3-docs/examples-and-tutorials/)
+- [Deprecations](https://privatejava.github.io/serverless-v3-docs/deprecations/) - Important changes in v3
+
+---
+
+## About Serverless Framework v3
+
+This is the guiding principle behind the Serverless Framework, which was developed following the release of AWS Lambda in 2014. The Serverless Framework pioneered serverless architecture on AWS, a transformative approach to building applications on cloud infrastructure that auto-scales, incurs no charges when idle, and typically demands minimal maintenance. 
+
+**Serverless Framework v3** represents a major evolution with:
+- ⚡ **Faster deployments** - Improved performance and reduced deployment times
+- 🎯 **Better developer experience** - Enhanced CLI, clearer error messages, and improved workflows
+- 🔒 **Enhanced security** - Better defaults and security practices
+- 🚀 **New features** - Direct deployment method, improved variable resolution, and more
+
+Today, it continues to be the leading developer tool for deploying serverless architectures.
 
 Here are the Serverless Framework's highlights:
 
@@ -19,17 +80,20 @@ Here are the Serverless Framework's highlights:
 - **Plugin Ecosystem** - Extend or modify the Framework and its operations via Plugins.
 - **Welcoming** - A passionate and welcoming community!
 
-Get started via the Serverless Framework CLI using [this guide](getting-started.md).
+## Community & Support
 
-Have questions? Join thousands of other users in our [Slack Channel](https://serverless.com/slack).
+Have questions? Join thousands of other users in our [Slack Channel](https://serverless.com/slack) or check out the [Examples Repository](https://github.com/serverless/examples) for inspiration.
 
-After that, we recommend you...
+## Repository Structure
 
-- [Study Serverless Framework's core concepts](providers/aws/guide/intro.md)
-- [Get inspiration from these Serverless Framework templates](https://github.com/serverless/examples)
-- [Discover all of the events that can trigger AWS Lambda functions](providers/aws/guide/events.md)
-- [Bookmark Serverless Framework's `serverless.yml` guide](providers/aws/guide/serverless.yml.md)
-- [Search the plugins registry to extend Serverless Framework](https://www.serverless.com/plugins)
+This repository contains the **complete source documentation for Serverless Framework v3**. The documentation is built using MkDocs and automatically deployed to GitHub Pages.
+
+- **Source files**: All v3 documentation is in the `docs/` directory
+- **Configuration**: `mkdocs.yml` contains the site configuration and navigation
+- **Build**: Documentation is automatically built and deployed via GitHub Actions
+- **Version**: This documentation is specifically for **Serverless Framework v3**
+
+> 💡 **Note**: If you're looking for v2 documentation, please refer to the [official Serverless Framework docs](https://www.serverless.com/framework/docs/).
 
 ## Deploying to GitHub Pages
 
